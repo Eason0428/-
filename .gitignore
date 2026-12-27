@@ -1,0 +1,8 @@
+.env
+__pycache__/
+.lgd-nfy*
+*.db
+*.db-*
+.env.*
+!.env.example
+.venv/
